@@ -1,0 +1,6 @@
+{
+  "name": "Loan EMI Calculator",
+  "description": "A modern client-side Loan EMI Calculator using the reducing-balance formula with Indian Rupee formatting and strict input validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
